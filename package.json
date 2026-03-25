@@ -1,10 +1,10 @@
 {
-  "name": "mirotransfer",
+  "name": "mirograbber",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Copy ad creative blocks from a read-only Miro board to a writable board",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "read": "node 1-read.js",
+    "transfer": "caffeinate -i node 2-transfer.js"
   },
   "keywords": [],
   "author": "",
